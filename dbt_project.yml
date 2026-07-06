@@ -37,11 +37,15 @@ clean-targets:         # directories to be removed by `dbt clean`
 
 models:
   ecommerce_analytics:
+
     staging:
+      +schema: STAGING
       +materialized: view
 
     intermediate:
+      +schema: INTERMEDIATE
       +materialized: view
 
     marts:
+      +schema: MART
       +materialized: table
