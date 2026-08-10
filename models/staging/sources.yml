@@ -1,0 +1,12 @@
+version: 2
+
+sources:
+  - name: bronze
+    database: S3SF
+    schema: PUBLIC
+
+    tables:
+      - name: BRONZE_CUSTOMERS
+      - name: BRONZE_PRODUCTS
+      - name: BRONZE_ORDERS
+      - name: BRONZE_ORDER_ITEMS
